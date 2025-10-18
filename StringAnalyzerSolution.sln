@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringAnalyzerApp", "StringAnalyzer\StringAnalyzerApp.csproj", "{DDB94B9C-D04D-44F8-BC8C-53E1C84045C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringAnalyzerApp.Tests", "StringAnalyzer.Tests\StringAnalyzerApp.Tests.csproj", "{7A4639FA-A9A5-4822-83D4-BB72788B6E28}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDB94B9C-D04D-44F8-BC8C-53E1C84045C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDB94B9C-D04D-44F8-BC8C-53E1C84045C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDB94B9C-D04D-44F8-BC8C-53E1C84045C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDB94B9C-D04D-44F8-BC8C-53E1C84045C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A4639FA-A9A5-4822-83D4-BB72788B6E28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A4639FA-A9A5-4822-83D4-BB72788B6E28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A4639FA-A9A5-4822-83D4-BB72788B6E28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A4639FA-A9A5-4822-83D4-BB72788B6E28}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
